@@ -1,0 +1,11 @@
+{
+  "name": "Remix Remix YOU \u0026 ME",
+  "description": "مساعدك الذكي للحوار والإبداع — تجربة محادثة ذكية سريعة باللغة العربية والإنجليزية.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
